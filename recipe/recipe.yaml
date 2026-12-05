@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.8.3.post1"
+  version: "0.8.4"
 
 package:
   name: ta-lib
@@ -9,7 +9,7 @@ package:
 
 source:
   - url: https://github.com/TA-Lib/ta-lib-python/archive/refs/tags/v${{ version }}.tar.gz
-    sha256: 76e7f5b29815c639da2df72ebb5f008e38a655d726c5cc984bb3f7c10adb1532
+    sha256: 5218d3385b195ab0a427d929d465411b43a937c288f4f3c995e2c220818f10ef
 
 build:
   number: 0
