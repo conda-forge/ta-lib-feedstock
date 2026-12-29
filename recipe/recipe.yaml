@@ -44,7 +44,7 @@ requirements:
     - pkg-config
   host:
     - cython
-    - libta-lib >=0.8.1
+    - libta-lib >=0.8.4
     - numpy
     - pip
     - python
